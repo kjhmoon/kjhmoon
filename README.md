@@ -43,7 +43,7 @@
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-
+[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/kjhmoon/FitWallpaper)
 [![Live Service](https://img.shields.io/badge/Live_Service-fitwallpaper.com-2563EB?style=for-the-badge)](https://fitwallpaper.com)
 
 ---
